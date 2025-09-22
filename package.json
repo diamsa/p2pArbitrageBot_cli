@@ -1,0 +1,36 @@
+{
+  "name": "tracker-cli",
+  "version": "1.0.0",
+  "description": "Command Line Interface for Arbitrage Bot - Real-time tracking and alert management",
+  "main": "bin/tracker-cli.js",
+  "bin": {
+    "tracker-cli": "./bin/tracker-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/tracker-cli.js",
+    "dev": "node bin/tracker-cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "arbitrage",
+    "trading",
+    "cli",
+    "terminal",
+    "cryptocurrency"
+  ],
+  "author": "Arbitrage Bot Team",
+  "license": "MIT",
+  "dependencies": {
+    "yargs": "^17.7.2",
+    "ink": "^3.2.0",
+    "axios": "^1.6.0",
+    "eventsource": "^2.0.2",
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2",
+    "conf": "^10.2.0",
+    "react": "^17.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
